@@ -4,10 +4,11 @@ This project helps Mr. Ring and other Pomfret teachers get Canvas rosters into G
 
 ## Status (as of December 11, 2026)
 
+- **Activity:** not active right now, but it may be soon.
 - **Shipped:** Phase 1, Comment Docs (Canvas roster to one Google Doc per class, one tab per student), is built in Apps Script. The Sundial Helper direction and its safety rules were agreed on October 19 (#6).
 - **Open:** Phase 1 has not been tested with a teacher's real Canvas account. The Sundial Helper is not built yet: there is no `sundial-helper/` folder on `main` or on any branch. The team has no Sundial access, and the Sundial name format is unconfirmed. No code changes since October.
 - **Next:** test Phase 1 with Mr. Ring's Canvas account (README step 4). Then build the helper against a practice page once a teacher gives the page layout without student data.
-- **Waiting on:** Mr. Ring for the account test and layout details; the tech office before the helper can match Sundial's address. Not confirmed whether the case is active right now.
+- **Waiting on:** Mr. Ring for the account test and layout details; the tech office before the helper can match Sundial's address.
 
 ## How we work
 
